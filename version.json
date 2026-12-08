@@ -1,7 +1,7 @@
 {
   "app": "grape-dc-gui",
-  "latest": "version-0.0.2",
-  "minimum": "version-0.0.1",
+  "latest": "version-0.0.5",
+  "minimum": "version-0.0.5",
   "build_date": "2026-12-08T14:30:00Z",
   "channel": "stable",
   "url": "https://github.com/Theblaxcze-exploiter/grape-dc-bot-runner/releases",
